@@ -1,0 +1,8 @@
+requests
+wikipedia
+beautifulsoup4
+pillow
+numpy
+opencv-python
+svglib
+reportlab
